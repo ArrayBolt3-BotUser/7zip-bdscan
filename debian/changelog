@@ -1,0 +1,734 @@
+7zip (26.06+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.06+dfsg
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 09 Nov 2026 08:56:32 +0900
+
+7zip (26.05+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.05+dfsg
+  * Rediff patches
+  * Use "-fPIC" instead of "-fpic" for better usage
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 22 Oct 2026 12:13:35 +0900
+
+7zip (26.04+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.04+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 07 Oct 2026 08:39:03 +0900
+
+7zip (26.03+dfsg-3) unstable; urgency=medium
+
+  * Reduce white spaces from debian/control
+  * Suggests 7zip-doc
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 13 Sep 2026 00:37:35 +0900
+
+7zip (26.03+dfsg-2) unstable; urgency=medium
+
+  * Add debug symbols to assembly files
+  * Drop stray tab
+  * Not forward Debian specific patches to upstream
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 11 Sep 2026 10:21:08 +0900
+
+7zip (26.03+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.03+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 04 Sep 2026 22:55:39 +0900
+
+7zip (26.02+dfsg-3) unstable; urgency=medium
+
+  * Upgrade debhelper-compat level to 14
+  * Drop unused variable misc:Depends
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 23 Aug 2026 13:08:39 +0900
+
+7zip (26.02+dfsg-2) unstable; urgency=medium
+
+  * Extend copyright years
+  * Add more text for "-mcp=" option in man page
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 04 Jul 2026 16:59:36 +0900
+
+7zip (26.02+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.02+dfsg
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 27 Jun 2026 22:16:09 +0900
+
+7zip (26.01+dfsg-3) unstable; urgency=medium
+
+  * Update dates in man pages.
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 23 Jun 2026 08:39:18 +0900
+
+7zip (26.01+dfsg-2) unstable; urgency=medium
+
+  * Update patch for better description text
+  * Refactor and simplify compilation options
+  * Add "7Z" to Make values
+  * Rediff patches
+  * Use "-Wno-error=" option instead of #pragma
+  * Minimize "-Wno-error=array-bounds" usage for specific files
+  * Use "-Wno-error=array-bounds" option to some specific files to avoid
+    false-positive error on GCC 16
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 11 May 2026 20:55:24 +0900
+
+7zip (26.01+dfsg-1) unstable; urgency=medium
+
+  * Revert version mangle for new upstream version
+  * New upstream version 26.01+dfsg
+  * Rediff patches
+  * Update man page for new "-spo{d|c|r}" option
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 28 Apr 2026 20:05:51 +0900
+
+7zip (26.00+dfsg1-3) unstable; urgency=medium
+
+  * Relax "breaks"/"replaces" line in debian/control
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 19 Apr 2026 23:44:29 +0900
+
+7zip (26.00+dfsg1-2) unstable; urgency=medium
+
+  * Upgrade Debian Policy version
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 01 Apr 2026 04:04:20 +0900
+
+7zip (26.00+dfsg1-1) unstable; urgency=medium
+
+  * Use upstream source from GitHub
+  * Drop file permission hack
+  * New upstream version 26.00+dfsg1
+  * Change newline characters in patch files to Unix style
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 01 Apr 2026 01:50:36 +0900
+
+7zip (26.00+dfsg-5) unstable; urgency=medium
+
+  * Rediff patches
+  * Fix: Globally suppress GCC 11+ -Warray-bounds false positives
+    (Closes: #1132057)
+  * Apply patch for GCC-16+ only
+  * Forward array-bounds patch to upstream
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 29 Mar 2026 16:54:17 +0900
+
+7zip (26.00+dfsg-4) unstable; urgency=medium
+
+  * Add more fixup for version strings
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 15 Mar 2026 14:14:19 +0900
+
+7zip (26.00+dfsg-3) unstable; urgency=medium
+
+  * Fix Dversion-Mangle to download correct upstream file
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 14 Mar 2026 13:37:49 +0900
+
+7zip (26.00+dfsg-2) unstable; urgency=medium
+
+  [ Sylvain Beucler ]
+  * Typo
+  * Typos in 7z Debian manpage
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 05 Mar 2026 12:46:40 +0900
+
+7zip (26.00+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 26.00+dfsg
+  * Rediff patches
+  * Extend copyright years
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 13 Feb 2026 16:12:27 +0900
+
+7zip (25.01+dfsg-5) unstable; urgency=medium
+
+  * Upgrade Debian standards to 4.7.3
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 27 Dec 2025 23:00:04 +0900
+
+7zip (25.01+dfsg-4) unstable; urgency=medium
+
+  * Lintian fix: redundant-rules-requires-root-no-field
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 03 Nov 2025 13:30:51 +0900
+
+7zip (25.01+dfsg-3) unstable; urgency=medium
+
+  * Drop Emacs mode line from debian/watch
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 29 Sep 2025 11:28:16 +0900
+
+7zip (25.01+dfsg-2) unstable; urgency=medium
+
+  * Use V5 format for watch file
+  * Drop unused CI variable
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 23 Aug 2025 11:47:31 +0900
+
+7zip (25.01+dfsg-1) unstable; urgency=medium
+
+  * Add upstream repository
+  * New upstream version 25.01+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 04 Aug 2025 11:33:19 +0900
+
+7zip (25.00+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 25.00+dfsg
+  * Rediff patches
+  * Drop unused macro while building SFX stub
+  * Disable CI for upstream codes branch
+  * Enable cross build test in CI
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 08 Jul 2025 00:16:13 +0900
+
+7zip (24.09+dfsg-8) unstable; urgency=medium
+
+  [ Roger Shimizu ]
+  * d/control: Add B-D: dh-exec (>= 0.30~)
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 08 May 2025 19:46:16 +0900
+
+7zip (24.09+dfsg-7) unstable; urgency=medium
+
+  * Upgrade Debian policy to 4.7.2
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 01 Mar 2025 22:06:59 +0900
+
+7zip (24.09+dfsg-6) unstable; urgency=medium
+
+  [ Dmitry Shachnev ]
+  * Update 0004 patch to the latest version from upstream PR #36.
+
+  [ YOKOTA Hiroshi ]
+  * Enable assembly code for arm64
+  * Use "clocale" instead of "locale.h" for C++ code
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 26 Feb 2025 16:04:16 +0900
+
+7zip (24.09+dfsg-5) unstable; urgency=medium
+
+  * Upgrade Debian policy standards to 4.7.1
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 23 Feb 2025 08:44:31 +0900
+
+7zip (24.09+dfsg-4) unstable; urgency=medium
+
+  * This version enables assembler code for amd64 architecture
+    (Closes: #1090988).
+    amd64 assembler code requires asmc-linux package and both builder/target
+    architecture is amd64.
+    If assembler code is enabled, you see "ASM" label in command line help
+    message.
+    > $ 7z
+    > 7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+    > 64-bit locale=*** Threads:*** OPEN_MAX:***, ASM
+    ----------------------------------------------^^^
+
+  * Use assembler code on amd64
+  * Use "-c" flags for asmc
+  * dh-exec dose not support wildcards while renameing-install
+  * Refactor
+  * Add "-fpic" for Asmc options
+  * Add "-Z7" (full debug info) options for Asmc code
+  * Asmc doesn't support DWARF style debug symbols
+  * Refactor debian/*.install script
+  * Refactor
+  * Renumber patches
+  * Add "DEB_" prefix for Debian packaging values
+  * Update Lintian overrides
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 10 Feb 2025 22:16:07 +0900
+
+7zip (24.09+dfsg-3) unstable; urgency=medium
+
+  * Add note for unexpected recursive operations behavior (Closes: #1091693)
+  * Add note for unexpected recursive operations behavior to usage text
+  * Rediff patches
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 03 Jan 2025 12:51:08 +0900
+
+7zip (24.09+dfsg-2) unstable; urgency=medium
+
+  * Drop kfreebsd options
+  * Add compilation options only for hurd-i386
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 04 Dec 2024 01:32:07 +0900
+
+7zip (24.09+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 24.09+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 03 Dec 2024 21:36:18 +0900
+
+7zip (24.08+dfsg-2) unstable; urgency=medium
+
+  * Add a document about CVE-2024-11477 to changelog entry at 7zip/24.07+dfsg-1
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 23 Nov 2024 01:21:11 +0900
+
+7zip (24.08+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 24.08+dfsg
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 12 Aug 2024 23:13:32 +0900
+
+7zip (24.07+dfsg-2) unstable; urgency=medium
+
+  * Hardening Debian patch
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 26 Jul 2024 11:27:24 +0900
+
+7zip (24.07+dfsg-1) unstable; urgency=medium
+
+  This version fixes CVE-2024-11477 (aka: ZDI-24-1532).
+
+  CVE-2024-11477 was introduced from 24.05+dfsg-1 and fixes in 24.07+dfsg-1.
+  CVE-2024-11477 is a integer underflow remote code execution vulnerability in
+  source code at "C/ZstdDec.c".
+
+  See also:
+    https://www.zerodayinitiative.com/advisories/ZDI-24-1532/
+    https://www.7-zip.org/history.txt
+    https://www.security.nl/posting/866544/Beveiligingslek+in+7-Zip+maakt+remote+code+execution+mogelijk
+
+  * New upstream version 24.07+dfsg
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 20 Jun 2024 08:10:26 +0900
+
+7zip (24.06+dfsg-4) unstable; urgency=medium
+
+  [ Dmitry Shachnev ]
+  * Update 0004 patch to fix duplicate entries for languages with two scripts.
+
+  [ YOKOTA Hiroshi ]
+  * Add man page section for "-mcp=code page" option
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 09 Jun 2024 20:32:04 +0900
+
+7zip (24.06+dfsg-3) unstable; urgency=medium
+
+  * Rediff patches
+    Add metadata for a patch file
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 29 May 2024 11:53:28 +0900
+
+7zip (24.06+dfsg-2) unstable; urgency=medium
+
+  [ Ivan Sorokin ]
+  * Fix ANSI archives support,
+    see https://sourceforge.net/p/sevenzip/bugs/1060/
+
+  [ YOKOTA Hiroshi ]
+  * Revert "routine-update: Ready to upload to unstable" (Closes: #1072074)
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 28 May 2024 16:16:11 +0900
+
+7zip (24.06+dfsg-1) unstable; urgency=medium
+
+  [ Ivan Sorokin ]
+  * Use system locale to select codepage for legacy zip archives
+  * Fixed some minor errors:
+      1) Avoid possible problems with table size calculation
+      2) Assume CP437 if charset detection fails
+  * This code branch was actually unused
+  * added -mcp support
+
+  [ YOKOTA Hiroshi ]
+  * New upstream version 24.06+dfsg
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 28 May 2024 02:36:02 +0900
+
+7zip (24.05+dfsg-3) unstable; urgency=medium
+
+  * Use DEP5 license name
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 17 May 2024 13:07:29 +0900
+
+7zip (24.05+dfsg-2) unstable; urgency=medium
+
+  * Add license text for Zstandard code
+  * Extend years
+  * Use canonical license identifier
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 16 May 2024 19:56:36 +0900
+
+7zip (24.05+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 24.05+dfsg
+  * Rediff patches
+  * Reorder sequence of d/control fields by cme (routine-update)
+  * Restore Breaks and Replaces line
+  * Renumber patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 16 May 2024 14:55:00 +0900
+
+7zip (23.01+dfsg-12) unstable; urgency=medium
+
+  * Forward 64 bits time patch to upstream
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 11 Apr 2024 19:53:23 +0900
+
+7zip (23.01+dfsg-11) unstable; urgency=medium
+
+  * 64bit time data type fix
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 11 Apr 2024 15:31:30 +0900
+
+7zip (23.01+dfsg-10) unstable; urgency=medium
+
+  * Upgrade Debian standards
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 11 Apr 2024 12:40:49 +0900
+
+7zip (23.01+dfsg-9) unstable; urgency=medium
+
+  * Typo fix
+  * Add Lintian overrides for source code
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 11 Apr 2024 11:32:28 +0900
+
+7zip (23.01+dfsg-8) unstable; urgency=medium
+
+  * Drop hard dependency in 7zip-standalone to minimize installation size
+    (Closes: #1061485)
+  * Add man page for 7zz(1) instead of file link
+  * Has both Breaks+Replaces and Conflicts against p7zip-full and p7zip
+    (Closes: #1061486)
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 26 Jan 2024 00:36:59 +0900
+
+7zip (23.01+dfsg-7) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * rules: Generalize DEB_HOST_ARCH testing.
+
+  [ YOKOTA Hiroshi ]
+  * Cosmetic fix
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 13 Nov 2023 12:13:13 +0900
+
+7zip (23.01+dfsg-6) unstable; urgency=medium
+
+  * Remove redundant Breaks line
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 21 Aug 2023 09:51:32 +0900
+
+7zip (23.01+dfsg-5) unstable; urgency=medium
+
+  * Avoid file conflicts when in unpack 7zip-standalone package
+    (Closes: #1050118)
+  * Use more better word for changelog
+  * Fix typo
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 21 Aug 2023 00:03:12 +0900
+
+7zip (23.01+dfsg-4) unstable; urgency=medium
+
+  * Move /usr/bin/7zz to 7zip-standalone package (Closes: #1042452)
+  * Change recommends to suggests about 7zip-standalone package
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 20 Aug 2023 17:01:29 +0900
+
+7zip (23.01+dfsg-4~exp1) experimental; urgency=medium
+
+  * Move /usr/bin/7zz to 7zip-standalone package
+  * Update ignore list
+  * Replace with p7zip
+  * Import p7zip(1) script from p7zip package
+  * Provides p7zip to replace it
+  * Add Conflicts to remove p7zip from machine
+  * Lintian fix
+  * Man page link fix
+  * Update man page about plugins support
+  * Cosmetic fix
+  * Update autopkgtest
+  * Use 7z for full benchmark test
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 06 Aug 2023 21:18:17 +0900
+
+7zip (23.01+dfsg-3) unstable; urgency=medium
+
+  * Rediff patches
+  * Forward patches to upstream
+  * Revise armhf patch
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 23 Jun 2023 08:10:08 +0900
+
+7zip (23.01+dfsg-2) unstable; urgency=medium
+
+  * Compilation fix for armel/armhf/powerpc
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 21 Jun 2023 12:52:27 +0900
+
+7zip (23.01+dfsg-1) unstable; urgency=medium
+
+  * Rediff patches
+  * Remove unwanted exec permissions
+  * New upstream version 23.01+dfsg
+  * Rediff patches
+  * Rediff patches
+  * Renumber patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 21 Jun 2023 03:29:25 +0900
+
+7zip (22.01+dfsg-9) unstable; urgency=medium
+
+  This version provides 7z/7za/7zr commands as 7z.7zip/7za.7zip/7zr.7zip .
+
+  * Remove unwanted exec permissions when importing from upstream tarball
+  * Strict paths in post-unpack hook
+  * Remove unwanted exec permissions
+  * Rediff patches
+  * Build other flavors binary
+  * Use dh-exec to install with another name
+  * Update ignore list
+  * Install files to another place
+  * Install trampoline scripts to invoke real executable
+  * Install "7za" and "7zr"
+  * Move manual path
+  * Add alternative selection
+  * Update clean target
+  * Add "7zip" prefix to packager files
+  * Update ignore list
+  * Rediff patches
+  * Use conf-mode
+  * Add tests for other binaries
+  * Show supported format list
+  * Enable Rar format for 7z as "p7zip" package
+  * Mention "7zip-rar" package to support RAR files
+  * Update copyright years
+  * Text fix
+  * Update manual page
+  * Add manuals for variant binaries
+  * Update alternative list
+  * Disable alternative selection
+  * Add some text about variant commands to manual page
+  * Fixup test code
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 31 May 2023 23:03:45 +0900
+
+7zip (22.01+dfsg-8) unstable; urgency=medium
+
+  * Upgrade Debian standards
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sun, 18 Dec 2022 21:09:42 +0900
+
+7zip (22.01+dfsg-7) unstable; urgency=medium
+
+  Reproducible build tester in Sid (unstable) fails to strip some debug infos
+  like build paths. This makes fail to reproducible build.
+
+  * Rediff patches
+  * Revert "Enable link time optimization (LTO)"
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 09 Dec 2022 20:26:57 +0900
+
+7zip (22.01+dfsg-6) unstable; urgency=medium
+
+  * Remove unwanted hack for object files
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 07 Dec 2022 21:34:51 +0900
+
+7zip (22.01+dfsg-5) unstable; urgency=medium
+
+  * Enable link time optimization (LTO)
+  * Manually de-reference pointers
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 03 Dec 2022 19:40:39 +0900
+
+7zip (22.01+dfsg-4) unstable; urgency=medium
+
+  * Revert "Enable link time optimization (LTO)"
+  * Revert "Manually de-reference pointers"
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 27 Aug 2022 20:28:56 +0900
+
+7zip (22.01+dfsg-3) unstable; urgency=medium
+
+  * Enable link time optimization (LTO)
+  * Manually de-reference pointers
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 27 Aug 2022 15:02:19 +0900
+
+7zip (22.01+dfsg-2) unstable; urgency=medium
+
+  * Rebuild with GCC 12 (Closes: #1012886)
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 23 Jul 2022 10:16:24 +0900
+
+7zip (22.01+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 22.01+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 16 Jul 2022 23:15:07 +0900
+
+7zip (22.00+dfsg-2) unstable; urgency=medium
+
+  * Initialize uninitialized value
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 21 Jun 2022 15:07:28 +0900
+
+7zip (22.00+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 22.00+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 21 Jun 2022 13:19:35 +0900
+
+7zip (21.07+dfsg-5) unstable; urgency=medium
+
+  * Upgrade Debian standards
+  * ftbfs fix with GCC-12
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 17 Jun 2022 08:22:16 +0900
+
+7zip (21.07+dfsg-4) unstable; urgency=medium
+
+  * More generalize STDIN handling when in password input
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 23 Feb 2022 17:53:04 +0900
+
+7zip (21.07+dfsg-3) unstable; urgency=medium
+
+  * Disable local echo display when in input passwords (Closes: #1006238)
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 22 Feb 2022 22:14:45 +0900
+
+7zip (21.07+dfsg-2) unstable; urgency=medium
+
+  * Upstream now offers ".tar.xz" archive
+  * Add "+dfsg" for repacked upstream source archive
+  * Refactor Debian version string
+  * Reorder watch file options
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 22 Jan 2022 16:00:16 +0900
+
+7zip (21.07+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 21.07+dfsg
+  * Rediff patches
+  * Renumber patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 28 Dec 2021 18:50:38 +0900
+
+7zip (21.06+dfsg-1) unstable; urgency=medium
+
+  * New upstream version 21.06+dfsg
+  * Rediff patches
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 01 Dec 2021 08:54:09 +0900
+
+7zip (21.04~beta+dfsg-1) unstable; urgency=medium
+
+  * Use dpkg snippet to get cross-build environment
+  * New upstream version 21.04~beta+dfsg
+  * Refresh patch queue
+  * Reorder patch
+  * Patch is once forwarded to upstream
+  * Rename patch
+  * Renumber patch
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 03 Nov 2021 14:44:05 +0900
+
+7zip (21.03~beta+dfsg-6) unstable; urgency=medium
+
+  * Add upstream metadata
+  * Add upstream change log to metadata
+  * Typo fix
+  * GCC 11 wants "if" statement must guarded by {} (Closes: #997097)
+  * Guard ARM v8 feature from old architecture
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 23 Oct 2021 21:41:54 +0200
+
+7zip (21.03~beta+dfsg-5) unstable; urgency=medium
+
+  * Update ARM NEON patch
+  * Use "__ARM_ARCH" to split "armel" and "armhf"
+  * Define AT_HWCAP if not defined on kfreebsd
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 23 Sep 2021 02:08:08 +0900
+
+7zip (21.03~beta+dfsg-4) unstable; urgency=medium
+
+  * Disable SHA hardware acceleration on armel
+  * Rename patch file
+  * Use pre-defined macro for ARM NEON code
+  * Add GNU Hurd section
+  * Add simple benchmark test for armhf
+  * Use pipe instead of intermediate files
+  * Use __ARM_NEON instead of __ARM_NEON__
+  * Add more NEON fix
+  * Rename patch file
+  * Add kFreeBSD fix to avoid sysinfo(2) usage
+  * Rename patch file
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 22 Sep 2021 09:41:34 +0200
+
+7zip (21.03~beta+dfsg-3) unstable; urgency=medium
+
+  [ YOKOTA Hiroshi ]
+  * Disable hardware AES support on armel
+  * Define UTIME_OMIT if not defined yet
+  * Typo fix
+  * Trivial fix for hurd-i386
+
+ -- Dylan Aïssi <daissi@debian.org>  Wed, 15 Sep 2021 16:14:46 +0200
+
+7zip (21.03~beta+dfsg-2) unstable; urgency=medium
+
+  * Update versioning scheme in watch file
+  * Simplify version scanner
+  * Use more Perl regex syntax
+  * Refactor regex
+  * Upgrade Debian standards version
+  * Update man page
+  * Use synopsis macro
+  * Use more macros
+  * Add web title name
+  * Allow cross build
+  * Reorder variables
+  * Use upstream value for cross compilation
+  * Use GCC 10 warning options
+  * Add architecture specific compiler options
+  * Allow unused parameter when big endian architectures
+  * Use pre-processor macro to disable NEON ABI
+  * Add PATH_MAX fix for GNU Hurd
+  * Update to better PATH_MAX fix
+  * Simplify "unused" attributes code
+  * Use C++ functions
+  * Add another unused parameter to patch file
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Wed, 15 Sep 2021 14:29:19 +0900
+
+7zip (21.03~beta+dfsg-1) unstable; urgency=medium
+
+  [ YOKOTA Hiroshi ]
+  * New upstream version 21.03~beta+dfsg
+  * Use pristine-tar by default
+  * Refresh patch queue
+  * Renumber patch queue
+
+  [ Dylan Aïssi ]
+  * Update d/copyright for new upstream files
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Thu, 22 Jul 2021 21:47:30 +0900
+
+7zip (21.02~alpha+dfsg-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #988689)
+
+ -- Dylan Aïssi <daissi@debian.org>  Tue, 22 Jun 2021 09:50:30 +0200

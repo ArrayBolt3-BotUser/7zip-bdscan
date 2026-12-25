@@ -1,0 +1,7 @@
+Version: 5
+
+Template: GitHub
+Owner: ip7z
+Project: 7zip
+Dversion-Mangle: s/\+dfsg\d?$//
+Oversion-Mangle: s/$/+dfsg/
